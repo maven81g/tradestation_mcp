@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides TradeStation API integration for Claude Code and other MCP clients.
 
+<a href="https://glama.ai/mcp/servers/@maven81g/tradestation_mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@maven81g/tradestation_mcp/badge" alt="TradeStation Server MCP server" />
+</a>
+
 ## Features
 
 - Real-time market data (quotes, bars, option chains)
